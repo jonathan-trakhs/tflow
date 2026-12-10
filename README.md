@@ -35,4 +35,6 @@ A continuación, para instalar TensorFlow con soporte para GPU:
 > `pip install --upgrade pip`  
 > `pip install tensorflow[and-cuda]`
 
-### TensorFlow y sus temidos *Warnings*
+### TensorFlow y sus temidos *Warnings*  
+Ejecutar TensorFlow en WSL, Linux, o OSX suele resultar enfadoso debido a la cantidad de *Warnings* que arroja en consola. Y al equipo de TensorFlow parece no importarle, ya que en su misma documentación oficial ponen resultados que son difíciles de leer ya que incluyen estos *Warnings*. Tan solo un `import tensorflow as tf` en python puede llenar nuestra consola de varios warnings.  
+El problema con estos es que no son tan sistemáticos para mostrarse, suelen aparecer a veces incluso en medio de algún proceso iterativo, lo que dificulta demasiado analizar las salidas de nuestro código.
