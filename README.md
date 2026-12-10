@@ -24,6 +24,7 @@ Lo anterior cubre los aspectos básicos de instalación y ejecución de Ubuntu e
 *NOTA: La literatura recomienda por temas de optimización crear una carpeta dedicada en el directorio raíz del usuario de Ubuntu. Esto se puede lograr abriendo una ventana de Explorador de Windows y navegando directamente al directorio raíz del usuario, como se muestra a continuación:*  
 > Ejemplo: \\\wsl$\Ubuntu\home\nombreusuario\proyectos.  
 
+*ahora para navegar a esta ruta desde la terminal de Ubuntu, simplemente se ejecuta `cd ~/proyectos`.*  
 Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con seguir las instrucciones del sitio oficial. Para esto, es recomendable crear primeramente un ambiente virtual de python, por lo que en la terminal estando dentro del directorio *proyectos* ejecutamos los siguientes comandos:  
 > `python3 -m venv myapp`  
 > `cd myapp`  
