@@ -5,7 +5,7 @@ Las instrucciones que a continuación se describen fueron probadas utilizando *_
 ## WSL (Windows Subsystem for Linux)
 WSL es una característica de Windows que permite ejecutar una distribución de Linux directamente en PC sin la necesidad de hacer *dual-booting* o instalar algún manejador de máquinas virtuales adicional. Más información se puede encontrar en el sitio oficial [WSL](https://developer.microsoft.com/en-us/windows/wsl).
 
-- **Instalando WSL**  
+### **Instalando WSL**  
 Para verificar si se tiene instalado WSL, abra la términal y ejecute el siguiente comando:  
 > `wsl --list`
 
@@ -14,5 +14,5 @@ El comando anterior va a desplegar una lista de las distribuciones que se tengan
 
 Una vez el proceso de instalación haya termninado correctamente, se puede verificar nuevamente con `wsl --list` y como resultado se debería mostrar Ubuntu en la lista de distribuciones disponibles.
 
-- **Ejecutando Ubuntu en WSL**  
+### **Ejecutando Ubuntu en WSL**  
 Para ejecutar Ubuntu (o cualquier otra distribución) en WSL, en la términal ejecutar el siguiente comando: `wsl -d Ubuntu`.
