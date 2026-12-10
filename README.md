@@ -35,3 +35,4 @@ A continuación, para instalar TensorFlow con soporte para GPU:
 > `pip install --upgrade pip`  
 > `pip install tensorflow[and-cuda]`
 
+### TensorFlow y sus temidos *Warnings*
