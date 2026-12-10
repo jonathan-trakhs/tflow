@@ -3,4 +3,4 @@ Esta sección se enfoca en algunos *tips* para mejorar la experiencia de usuario
 Las instrucciones que a continuación se describen fueron probadas utilizando *__WSL__* en *__Windows 11 Pro__*.
 
 ## WSL (Windows Subsystem for Linux)
-WSL es una característica de Windows que permite ejecutar una distribución de Linux directamente en PC sin la necesidad de hacer *dual-booting* o instalar algún manejador de máquinas virtuales adicional. Más información sobre WSL se puede encontrar en el sitio oficial: https://developer.microsoft.com/en-us/windows/wsl.
+WSL es una característica de Windows que permite ejecutar una distribución de Linux directamente en PC sin la necesidad de hacer *dual-booting* o instalar algún manejador de máquinas virtuales adicional. Más información se puede encontrar en el sitio oficial [WSL](https://developer.microsoft.com/en-us/windows/wsl).
