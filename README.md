@@ -21,8 +21,10 @@ Para ejecutar Ubuntu en WSL, en la términal ejecutar el siguiente comando: `wsl
 Lo anterior cubre los aspectos básicos de instalación y ejecución de Ubuntu en WSL. Al ser una máquina virtual ligera que se ejecuta en Windows, es de mucha utilidad saber exactamente cómo acceder al directorio raíz de Ubuntu o en general de cualquier otra distribución de Linux instalada en WSL. Para tal efecto, abrir un Explorador de Archivos de Windows, y en la barra de direcciones ejecutar __\\\wsl$__ o __\\\wsl.localhost__; esto nos llevará directamente al directorio donde se encuentran las distribuciones instaladas en sus respectivos directorios.  
 
 ## TensorFlow en WSL  
-*NOTA: La literatura recomienda por temas de optimización crear una carpeta dedicada en el directorio raíz del usuario de Ubuntu. Esto se puede lograr abriendo una ventana de Explorador de Windows y navegando directamente al directorio raíz del usuario. Ejemplo: \\\wsl$\Ubuntu\home\nombreusuario\proyectos*.
-Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con seguir las instrucciones del sitio oficial. Para esto, es recomendable crear primeramente un ambiente virtual de python, por ejemplo:  
+*NOTA: La literatura recomienda por temas de optimización crear una carpeta dedicada en el directorio raíz del usuario de Ubuntu. Esto se puede lograr abriendo una ventana de Explorador de Windows y navegando directamente al directorio raíz del usuario, como se muestra a continuación:*  
+> Ejemplo: \\\wsl$\Ubuntu\home\nombreusuario\proyectos.  
+
+Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con seguir las instrucciones del sitio oficial. Para esto, es recomendable crear primeramente un ambiente virtual de python, por lo que en la términal estando dentro del directorio *proyectos* ejecutamos los siguientes comandos:  
 > python3 -m venv myapp  
 > cd myapp  
 > source bin/activate
