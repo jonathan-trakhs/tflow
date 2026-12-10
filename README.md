@@ -40,8 +40,8 @@ Ejecutar TensorFlow en WSL, Linux, o OSX suele resultar enfadoso debido a la can
 El problema con estos es que no son tan sistemáticos para mostrarse, suelen aparecer a veces incluso en medio de algún proceso iterativo, lo que dificulta demasiado analizar las salidas de nuestro código.  
 
 Una de las 'soluciones' más comúnes que uno encuentra en Internet es lo siguiente:  
-> `import os`
-> `os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'`
+> `import os`  
+> `os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'`  
 > 
 > `import tensorflow as tf`
 
