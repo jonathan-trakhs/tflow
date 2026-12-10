@@ -29,7 +29,7 @@ Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con 
 > cd myapp  
 > source bin/activate
 
-A continuación, para instalar TensorFlow:  
+A continuación, para instalar TensorFlow con soporte para GPU:  
 > `pip install --upgrade pip`  
 > `pip install tensorflow[and-cuda]`
 
