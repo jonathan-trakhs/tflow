@@ -49,4 +49,6 @@ algo que puede 'funcionar' parcialmente, ya que muchos de los *warnings* ocurren
 > `nano ~/.bashrc`  
 > al final del archivo incluir la siguiente linea:  
 > `alias python="python 2> >(grep -v -E 'absl::InitializeLog|gpu_device.cc|oneDNN|onednn|cuDNN|cudnn|This TensorFlow binary|AVX2 AVX_VNNI FMA|XLA service|StreamExecutor|MLIR|ptxas|local_xla|TF_FORCE_GPU_ALLOW_GROWTH' >&2)"`
+>  presionar `Crtl + O` (para guardar los cambios)
+>  presionar `Ctrl + X` (para salir cerrar el archivo)
 
