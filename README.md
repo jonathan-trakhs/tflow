@@ -37,4 +37,12 @@ A continuación, para instalar TensorFlow con soporte para GPU:
 
 ### TensorFlow y sus temidos *Warnings*  
 Ejecutar TensorFlow en WSL, Linux, o OSX suele resultar enfadoso debido a la cantidad de *Warnings* que arroja en consola. Y al equipo de TensorFlow parece no importarle, ya que en su misma documentación oficial ponen resultados que son difíciles de leer ya que incluyen estos *Warnings*. Tan solo un `import tensorflow as tf` en python puede llenar nuestra consola de varios warnings.  
-El problema con estos es que no son tan sistemáticos para mostrarse, suelen aparecer a veces incluso en medio de algún proceso iterativo, lo que dificulta demasiado analizar las salidas de nuestro código.
+El problema con estos es que no son tan sistemáticos para mostrarse, suelen aparecer a veces incluso en medio de algún proceso iterativo, lo que dificulta demasiado analizar las salidas de nuestro código.  
+
+Una de las 'soluciones' más comúnes que uno encuentra en Internet es lo siguiente:  
+> `import os`
+> `os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'`
+> 
+> `import tensorflow as tf`
+
+algo que puede 'funcionar' parcialmente, ya que muchos de los *warnings* ocurren fuera del foco de la bandera TF_CPP_MIN_LOG_LEVEL. Una solución que realmente funciona es hacer uso del archivo de configuración de linux `.bashrc` que se encuentra en el directorio raíz del usuario.
