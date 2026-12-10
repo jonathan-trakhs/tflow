@@ -15,4 +15,4 @@ El comando anterior va a desplegar una lista de las distribuciones que se tengan
 Una vez el proceso de instalación haya termninado correctamente, se puede verificar nuevamente con `wsl --list` y como resultado se debería mostrar Ubuntu en la lista de distribuciones disponibles.
 
 ### **Ejecutando Ubuntu en WSL**  
-Para ejecutar Ubuntu (o cualquier otra distribución) en WSL, en la términal ejecutar el siguiente comando: `wsl -d Ubuntu`.
+Para ejecutar Ubuntu en WSL, en la términal ejecutar el siguiente comando: `wsl -d Ubuntu`.
