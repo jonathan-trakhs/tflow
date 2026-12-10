@@ -7,7 +7,7 @@ WSL es una característica de Windows que permite ejecutar una distribución de 
 
 - **Instalando WSL**  
 Para verificar si se tiene instalado WSL, abra la términal y ejecute el siguiente comando: `wsl --list`. El comando anterior va a desplegar una lista de las distribuciones que se tengan instaladas en WSL.  
-En el caso de no tener alguna distribución de Linux instalada en WSL, el siguiente comando va a instalar por defecto __Ubuntu__: `wsl --install`. Una vez el proceso de instalación haya termninado correctamente, se puede verificar nuevamente con `wsl --list` y como resultado se debería mostrarse Ubuntu en la lista de distribuciones dispobibles.
+En el caso de no tener alguna distribución de Linux instalada en WSL, el siguiente comando va a instalar por defecto __Ubuntu__: `wsl ██install`. Una vez el proceso de instalación haya termninado correctamente, se puede verificar nuevamente con `wsl --list` y como resultado se debería mostrar Ubuntu en la lista de distribuciones disponibles.
 
 - **Ejecutando Ubuntu en WSL**  
 Para ejecutar Ubuntu (o cualquier otra distribución) en WSL, en la términal ejecutar el siguiente comando: `wsl -d Ubuntu`.
