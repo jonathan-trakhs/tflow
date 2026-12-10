@@ -6,16 +6,16 @@ Las instrucciones que a continuación se describen fueron probadas utilizando *_
 WSL es una característica de Windows que permite ejecutar una distribución de Linux directamente en PC sin la necesidad de hacer *dual-booting* o instalar algún manejador de máquinas virtuales adicional. Más información se puede encontrar en el sitio oficial [WSL](https://developer.microsoft.com/en-us/windows/wsl).
 
 ### **Instalando WSL**  
-Para verificar si se tiene instalado WSL, abra la términal y ejecute el siguiente comando:  
+Para verificar si se tiene instalado WSL, abra la terminal y ejecute el siguiente comando:  
 > `wsl --list`
 
 El comando anterior va a desplegar una lista de las distribuciones que se tengan instaladas en WSL. En el caso de no tener WSL instalado o que no se muestre ninguna distribución de Linux instalada, el siguiente comando va a instalar WSL con __Ubuntu__ por defecto:  
 > `wsl ‑‑install`
 
-En el evento de que el comando anterior resulte en algún error, abrir una términal en modo Administrador y ejecutarlo nuevamente. Una vez el proceso de instalación haya termninado correctamente, se puede verificar nuevamente con `wsl --list` y como resultado se debería mostrar Ubuntu en la lista de distribuciones disponibles.
+En el evento de que el comando anterior resulte en algún error, abrir una terminal en modo Administrador y ejecutarlo nuevamente. Una vez el proceso de instalación haya termninado correctamente, se puede verificar nuevamente con `wsl --list` y como resultado se debería mostrar Ubuntu en la lista de distribuciones disponibles.
 
 ### **Ejecutando Ubuntu en WSL**  
-Para ejecutar Ubuntu en WSL, en la términal ejecutar el siguiente comando: `wsl -d Ubuntu`. Con esto, se mostrará la términal de Ubuntu. Es importante actualizar los paquetes de Ubuntu, para tal efecto, ejecutar el siguiente comando estando en la términal de Ubuntu:  
+Para ejecutar Ubuntu en WSL, en la terminal ejecutar el siguiente comando: `wsl -d Ubuntu`. Con esto, se mostrará la terminal de Ubuntu. Es importante actualizar los paquetes de Ubuntu, para tal efecto, ejecutar el siguiente comando estando en la terminal de Ubuntu:  
 > `sudo apt update && sudo apt upgrade -y`
 
 Lo anterior cubre los aspectos básicos de instalación y ejecución de Ubuntu en WSL. Al ser una máquina virtual ligera que se ejecuta en Windows, es de mucha utilidad saber exactamente cómo acceder al directorio raíz de Ubuntu o en general de cualquier otra distribución de Linux instalada en WSL. Para tal efecto, abrir un Explorador de Archivos de Windows, y en la barra de direcciones ejecutar __\\\wsl$__ o __\\\wsl.localhost__; esto nos llevará directamente al directorio donde se encuentran las distribuciones instaladas en sus respectivos directorios.  
@@ -24,7 +24,7 @@ Lo anterior cubre los aspectos básicos de instalación y ejecución de Ubuntu e
 *NOTA: La literatura recomienda por temas de optimización crear una carpeta dedicada en el directorio raíz del usuario de Ubuntu. Esto se puede lograr abriendo una ventana de Explorador de Windows y navegando directamente al directorio raíz del usuario, como se muestra a continuación:*  
 > Ejemplo: \\\wsl$\Ubuntu\home\nombreusuario\proyectos.  
 
-Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con seguir las instrucciones del sitio oficial. Para esto, es recomendable crear primeramente un ambiente virtual de python, por lo que en la términal estando dentro del directorio *proyectos* ejecutamos los siguientes comandos:  
+Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con seguir las instrucciones del sitio oficial. Para esto, es recomendable crear primeramente un ambiente virtual de python, por lo que en la terminal estando dentro del directorio *proyectos* ejecutamos los siguientes comandos:  
 > `python3 -m venv myapp`  
 > `cd myapp`  
 > `source bin/activate`
