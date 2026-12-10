@@ -25,9 +25,9 @@ Lo anterior cubre los aspectos básicos de instalación y ejecución de Ubuntu e
 > Ejemplo: \\\wsl$\Ubuntu\home\nombreusuario\proyectos.  
 
 Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con seguir las instrucciones del sitio oficial. Para esto, es recomendable crear primeramente un ambiente virtual de python, por lo que en la términal estando dentro del directorio *proyectos* ejecutamos los siguientes comandos:  
-> python3 -m venv myapp  
-> cd myapp  
-> source bin/activate
+> `python3 -m venv myapp`  
+> `cd myapp`  
+> `source bin/activate`
 
 A continuación, para instalar TensorFlow con soporte para GPU:  
 > `pip install --upgrade pip`  
