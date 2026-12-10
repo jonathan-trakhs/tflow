@@ -12,9 +12,10 @@ Para verificar si se tiene instalado WSL, abra la términal y ejecute el siguien
 El comando anterior va a desplegar una lista de las distribuciones que se tengan instaladas en WSL. En el caso de no tener alguna distribución de Linux instalada en WSL, el siguiente comando va a instalar por defecto __Ubuntu__:  
 > `wsl ‑‑install`
 
-Una vez el proceso de instalación haya termninado correctamente, se puede verificar nuevamente con `wsl --list` y como resultado se debería mostrar Ubuntu en la lista de distribuciones disponibles.
+En el evento de que el comando anterior resulte en algún error, abrir una términal en modo Administrador y ejecutarlo nuevamente. Una vez el proceso de instalación haya termninado correctamente, se puede verificar nuevamente con `wsl --list` y como resultado se debería mostrar Ubuntu en la lista de distribuciones disponibles.
 
 ### **Ejecutando Ubuntu en WSL**  
 Para ejecutar Ubuntu en WSL, en la términal ejecutar el siguiente comando: `wsl -d Ubuntu`. Con esto, se mostrará la términal de Ubuntu. Es importante actualizar los paquetes de Ubuntu, para tal efecto, ejecutar el siguiente comando estando en la términal de Ubuntu:  
 > `sudo apt update && sudo apt upgrade -y`
 
+Lo anterior cubre los aspectos básicos de instalación y ejecución de Ubuntu en WSL. Al ser una máquina virtual ligera que se ejecuta en Windows, es de mucha utilidad saber exactamente cómo acceder al directorio raíz de Ubuntu o en general de cualquier otra distribución de Linux instalada en WSL. Para tal efecto, abrir un Explorador de Archivos de Windows, y en la barra de direcciones ejecutar __\\wsl$__ o __\\wsl.localhost__; esto nos llevará directamente al directorio donde se encuentran las distribuciones instaladas en sus respectivos directorios.
