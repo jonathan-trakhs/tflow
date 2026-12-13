@@ -22,11 +22,14 @@ Lo anterior cubre los aspectos básicos de instalación y ejecución de Ubuntu e
 
 ## TensorFlow en WSL  
 *NOTA: La literatura recomienda por temas de optimización crear una carpeta dedicada en el directorio raíz del usuario de Ubuntu. Esto se puede lograr abriendo una ventana de Explorador de Windows y navegando directamente al directorio raíz del usuario, como se muestra a continuación:*  
-> Ejemplo: \\\wsl$\Ubuntu\home\nombreusuario\proyectos.  
+> Ejemplo: \\\wsl$\Ubuntu\home\nombreusuario\  
+
+*dentro de este directorio, crear una carpeta donde se podrán guardar los distintos entornos virtuales que se necesiten. En este caso se creará la carpeta `proyectos`, por lo que al final se tendrá una ruta como la siguiente:*  
+> \\\wsl$\Ubuntu\home\nombreusuario\proyectos  
 
 *ahora para navegar a esta ruta desde la terminal de Ubuntu, simplemente se ejecuta `cd ~/proyectos`.*  
 
-Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con seguir las instrucciones del sitio oficial. Para esto, es recomendable crear primeramente un ambiente virtual de python, por lo que en la terminal estando dentro del directorio *proyectos* ejecutamos los siguientes comandos:  
+Una vez instalado Ubuntu en WSL, instalar TensorFlow es muy sencillo. Basta con seguir las instrucciones del sitio oficial. Para esto, es recomendable crear primeramente un entorno virtual de python, por lo que en la terminal estando dentro del directorio *proyectos* ejecutamos los siguientes comandos:  
 > `python3 -m venv myapp`  
 > `cd myapp`  
 > `source bin/activate`
@@ -47,7 +50,7 @@ Una de las 'soluciones' más comúnes que uno encuentra en Internet es lo siguie
 
 lo anterior que puede 'funcionar' parcialmente, ya que muchos de los *warnings* ocurren fuera del foco de la bandera TF_CPP_MIN_LOG_LEVEL. Una solución mas 'estable' es hacer uso del archivo de configuración de linux `.bashrc` que se encuentra en el directorio raíz del usuario. En este archivo se va a definir un alias para python de tal forma que, con ayuda de `grep`, se van a definir filtros para redireccionar estos *warnings* de TensorFlow. A continuación el procedimiento:  
 
-Editar el archivo .bashrc que se encuentra en el directorio raíz del usuario (\\wsl.localhost\Ubuntu\home\nombreusuario\):  
+Para editar el archivo *.bashrc* que se encuentra en el directorio raíz del usuario (\\\wsl$\Ubuntu\home\nombreusuario\), en la terminal ejecutar:  
 > `nano ~/.bashrc`  
 
 al final del archivo incluir la siguiente linea:  
