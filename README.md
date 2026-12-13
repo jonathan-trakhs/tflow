@@ -46,6 +46,8 @@ Una de las 'soluciones' más comúnes que uno encuentra en Internet es lo siguie
 > `import tensorflow as tf`
 
 lo anterior que puede 'funcionar' parcialmente, ya que muchos de los *warnings* ocurren fuera del foco de la bandera TF_CPP_MIN_LOG_LEVEL. Una solución mas 'estable' es hacer uso del archivo de configuración de linux `.bashrc` que se encuentra en el directorio raíz del usuario. En este archivo se va a definir un alias para python de tal forma que, con ayuda de `grep`, se van a definir filtros para redireccionar estos *warnings* de TensorFlow. A continuación el procedimiento:  
+
+Editar el archivo .bashrc que se encuentra en el directorio raíz del usuario (\\wsl.localhost\Ubuntu\home\nombreusuario\):  
 > `nano ~/.bashrc`  
 
 al final del archivo incluir la siguiente linea:  
