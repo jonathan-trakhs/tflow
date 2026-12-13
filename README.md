@@ -51,5 +51,6 @@ lo anterior que puede 'funcionar' parcialmente, ya que muchos de los *warnings* 
 al final del archivo incluir la siguiente linea:  
 > `alias python="python 2> >(grep -v -E 'absl::InitializeLog|gpu_device.cc|oneDNN|onednn|cuDNN|cudnn|This TensorFlow binary|AVX2 AVX_VNNI FMA|XLA service|StreamExecutor|MLIR|ptxas|local_xla|TF_FORCE_GPU_ALLOW_GROWTH' >&2)"`  
 
-Para guardar los cambios, presionar `Crtl + O`. Para salir del editor nano, presionar `Ctrl + X`.
-
+Para guardar los cambios, presionar `Crtl + O`. Para salir del editor nano, presionar `Ctrl + X`.  
+Explicación del procedimiento:  
+- Primeramente `alias python="python..."` sobreescribe el comando *python* por defecto. En este caso, para mantener el comando tal cual simplemente se definió "python=python...", lo que nos permite seguir ejecutando los scripts desde consola con *python mi_script.py*. Sin embargo, se pudiera definir un alias más corto, por ejemplo: `alias py="python..."` sustituye el comando *python* por el comando *py*, por lo que para ejecutar un script desde consola ahora se haría como *py mi_script.py*.
